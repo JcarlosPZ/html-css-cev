@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+img{
+    width: 260px;
+}
+
+footer{
+    background-color: rgb(147, 32, 55);
+    color: white;
+    text-align: center;
+    height: 50px;
+    padding-top: 20px;
+}
+footer a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+
+}

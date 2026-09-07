@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: url(pacote-d013/imagens/fundo-madeira.jpg) no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#telefone {
+    position: relative;
+    width: 311px;
+    height: 627px;
+    background: url(pacote-d013/imagens/frame-iphone.png) no-repeat;
+    background-size: contain; /* Garante que a imagem cabe sem ser cortada */
+    background-position: center;
+}
+
+iframe#tela {
+    position: absolute;
+    top: 80px;
+    left: 22px;
+    width: 267px;
+    height: 471px;
+    overflow-x: hidden;
+}
+
+aside {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+aside img {
+    width: 50px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s;
+}
+
+aside img:hover {
+    transform: scale(1.1);
+}
