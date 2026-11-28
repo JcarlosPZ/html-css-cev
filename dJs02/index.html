@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    
+    <title>Cadastro</title>
+</head>
+<body>
+    <header>
+        <h1>Verificador de idade</h1>
+    </header>
+
+    <main>
+        <div id="geral">
+
+        <form>
+            <div >
+                <label for="ano">
+                    Ano de nascimento:
+                </label>
+                <input type="number" id="ano" name="ano" min="1900" max="2030" value="1900">
+            </div>
+
+            <div>
+                <label for="sexo">Sexo:</label>
+                <input type="radio" name="sexo" id="masculino" checked>
+                <label for="masculino" >Masculino</label>
+
+                <input type="radio" name="sexo" id="feminino">
+                <label for="feminino">Feminino</label>
+            </div>
+
+            <input type="button" value="Verificar" onclick="verificar()">
+        </form>
+
+        <h2 id="legenda">Preencha os dados acima</h2>
+
+        <div id="img"></div>
+
+
+        </div>
+        
+    </main>
+    
+    <footer>
+        <p>&copy;<a href="https://github.com/JcarlosPZ">JcarlosPZ </a></p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

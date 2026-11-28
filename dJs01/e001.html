@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Hora</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            box-sizing: border-box;
+        }
+
+        header h1{
+            text-align: center;
+            margin: 25px 0 25px 0 ;
+            font-size: 2em;
+        }
+
+        main{
+            background-color: gray;
+            width: 400px;
+            height: 300px;
+            margin: auto;
+            align-content: center;
+            border-radius: 10px;
+            text-align: center;       
+        }
+
+        section{
+            display: block;
+            margin: auto;
+        }
+
+        div#hora p{
+            font-size: 1.3em;
+        }
+
+        div#imagen{
+            background-color: black;
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7CHLpzLSOWTZdK3d8y28qcl7ADaMDVdw99VONqhzflA&s=10);
+            background-position: center;
+            background-size: cover;
+            border-radius: 50% 50%;
+            margin: auto;
+            width: 250px;
+            height: 250px;
+            margin: 10px auto;
+        }
+
+        footer{
+            font-size: 0.8em;
+            font-style: italic;
+            text-align: center;
+            margin-top: 10px;
+        }
+        
+        a{
+            text-decoration: none;
+            color: black;
+        }
+        a:hover{
+            color: blue;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1 id="saldacao">Hora do dia</h1>
+    </header>
+
+    <main>
+        <section>
+            <div id="hora">
+                <p>Aqui diz que horas são</p>
+            </div>
+            <div id="imagen">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p id="rodape"></p>
+    </footer>
+    
+    <script>
+        var sistema = new Date();
+        var h = sistema.getHours();
+        var m = sistema.getMinutes();
+        var f = sistema.getFullYear();
+        var txt = document.querySelector("div#hora p");
+        var link = document.querySelector("#rodape");
+        var s = document.querySelector("h1#saldacao");
+        var img = document.querySelector("div#imagen")
+
+        txt.innerHTML = `Agora são <strong>${h}:${m}</strong>`
+        link.innerHTML = `${f}  <a href="https://github.com/JcarlosPZ">JcarlosPZ </a>`
+
+        if(h>= 0 && h<12){
+            s.innerHTML = "Bom dia!"
+            document.body.style.backgroundColor = '#F89E36'
+        }
+        else if(h>=12 && h<18){
+            s.innerHTML = "Boa tarde!"
+            img.style.backgroundImage = "url(https://live.staticflickr.com/3711/12396770744_532c2741f9_b.jpg)"
+            document.body.style.backgroundColor = '#B4CDE2'
+        }
+        else if(h>=18){
+            s.innerHTML = "Boa noite!"
+            img.style.backgroundImage = "url(https://media.istockphoto.com/id/626906168/pt/foto/estaiada-bridge-sao-paulo.jpg?s=612x612&w=0&k=20&c=Krc3PK8oq8t9vmSDSHoY_6Ic9y20TDlsW0h2BNqRGPU=)"
+            document.body.style.backgroundColor = '#041D45'
+        }
+
+
+
+    
+    </script>
+</body>
+
+</html>
