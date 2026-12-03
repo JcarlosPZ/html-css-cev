@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Analisador de números</title>
+</head>
+<body>
+    <header>
+        <h1>Analisador de Números</h1>
+    </header>
+
+    <main>
+        <label for="num">Número (entre 1 e 100):</label>
+        <input type="number" name="num" id="num" min = "1" max = "100">
+        <button onclick="adicionar()">Adicionar</button>
+
+        <div id="resultado-area">
+            <select name="lista" id="lista" >
+                
+            </select><br>
+            <button onclick="finalizar()">Finalizar</button>
+        </div>
+
+        <div id="result">
+            
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy;<a href="https://github.com/JcarlosPZ">JcarlosPZ </a></p>
+    </footer>
+
+    <script src="script.js">
+        
+    </script>
+    
+</body>
+</html>
