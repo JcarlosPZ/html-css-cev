@@ -1,0 +1,123 @@
+@charset 'UTF-8';
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --bg-page: #F7FBFC;
+  --bg-soft: #DDEFF4;
+  --card: #FFFFFF;
+  --accent-soft: #A9DDE8;
+  --accent-focus: #4FA9C2;
+  --primary: #1F6F8B;
+  --primary-hover: #0F4C63;
+  --text: #0B2A38;
+  --text-muted: #4E6D7A;
+  --error: #B3261E;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body,html{
+    background-color: var(--bg-soft);
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    font-family: "Noto Sans", Arial, Helvetica, sans-serif;
+    color: var(--text);
+}
+
+main{
+    background-color: var(--bg-page);
+    border: 1px solid var(--accent-soft);
+    border-radius: 10px;
+    box-shadow:0px 3px 10px 0px black;
+}
+
+section{
+    padding: 30px 20px;
+
+}
+
+div#imagem{
+    background: url(../imagens/pexels-tranthangnhat-17570742.jpg);
+    height: 200px;
+    background-size: cover;
+    border-radius: 10px 10px 0px 0px ;
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+
+div#infos{
+    margin-bottom: 30px ;
+}
+
+h1{
+    font-size: 2.4rem;
+}
+
+h2{
+    font-size: small;
+    font-weight: 500;
+}
+
+button{
+    display: block;
+    margin: 5px auto;
+    width: 250px;
+    height: 40px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+}
+
+div.icons-login {
+    background-color: var(--primary-hover);
+    border-radius: 10px;
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: stretch;        /* o campo ocupa a altura toda da área interna */
+    padding: 5px;                /* mesma distância em cima, embaixo e à direita */
+    box-sizing: border-box;
+}
+
+div.icons-login .material-symbols-outlined {
+    width: 40px;
+    flex-shrink: 0;              /* o ícone não encolhe */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--bg-page);
+}
+
+div.icons-login .txt {
+    flex: 1;                     /* ocupa todo o espaço restante à direita */
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 0 12px;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background-color: var(--bg-page);
+    border: none;
+    
+}
+
+button#entrar{
+    border-radius: 10px;
+    background-color: var(--primary);
+    color: var(--bg-page);
+    
+}
+
+button#entrar:hover{
+    background-color: var( --primary-hover);
+}
+
+button#esqueci:hover{
+    font-weight: 500;
+}
