@@ -6,7 +6,7 @@
 @media screen and (min-width: 768px) {
     main {
         display: grid;
-        grid-template-columns: 1fr 2fr;   /* duas colunas iguais */
+        grid-template-columns: 1fr 2fr; 
         width: 80vw;
         max-width: 820px;
         overflow: hidden;

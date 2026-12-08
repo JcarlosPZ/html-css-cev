@@ -1,0 +1,99 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --header: #0F4C63;
+  --nav: #0B2A38;
+  --nav-hover: #1F6F8B;
+  --accent: #4FA9C2;
+  --page-bg: #DDEFF4;
+  --card: #FFFFFF;
+  --card-border: #A9DDE8;
+  --text: #0B2A38;
+  --text-muted: #4E6D7A;
+  --on-dark: #F7FBFC;
+}
+
+html{
+    background-color: var(--page-bg);
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    width: 60vw;
+    min-width: 400px;
+    margin: 20px auto;
+}
+
+header{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-content: space-evenly;
+    align-items: center;
+    width: 60vw;
+    min-width: 400px;
+    background-color: var(--header);
+    border-radius: 10px 10px 0 0;
+    padding: 10px 20px;
+}
+
+header > h1{
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--on-dark);
+    margin: 0 5px 5px 0;
+}
+
+ul{
+    display: flex;
+    margin-right: 90px;
+}
+
+header>ul>li{
+    background-color: var(--nav);
+    margin: 0 5px 0 0;
+    border-radius: 5px;
+    list-style: none;
+    min-height: 40px;
+    width: 70px;
+    align-content: center;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+header>ul>li>a{
+    color: var(--on-dark);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+li:hover{
+    background-color: var(--nav-hover);
+    cursor: pointer;
+}
+
+main{
+    background-color: var(--card);
+    padding: 32px 40px;
+    border-radius: 0 0 12px 12px;
+}
+
+main h2{
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+main p{
+    font-size: 1rem;
+    line-height: 1.7;
+    max-width: 90ch;
+    text-align: justify ;
+}
