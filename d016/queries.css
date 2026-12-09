@@ -1,0 +1,37 @@
+@charset "UTF8";
+
+@media screen and (max-width: 780px) {
+
+    header{
+        flex-flow: column wrap;
+    }
+    #burguer{
+        
+        display: block;
+        font-size: 45px;
+        color: var(--on-dark);
+        cursor: pointer;
+    }
+
+    header>nav{
+        display: none;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    header > nav.is-open {
+        display: flex;
+        flex-direction: column;
+    }
+
+    header > nav >ul{
+        flex-flow: column nowrap;
+        align-items: stretch;
+        gap: 6px;
+        width: 100%;
+    }
+
+    .option{
+        width: 100%;
+    }
+}
